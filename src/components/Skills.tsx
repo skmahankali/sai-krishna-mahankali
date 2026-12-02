@@ -90,6 +90,14 @@ const CATEGORIES = [
 
 const CERTS = [
   {
+    label: 'AWS Solutions Architect – Associate',
+    issuer: 'Amazon Web Services',
+    icon: '🏛️',
+    color: '#f97316',
+    href: 'https://www.credly.com/badges/de24d561-5c38-436c-b228-f3259b6a1ba5',
+    expires: '2029-11-30',
+  },
+  {
     label: 'AWS Cloud Practitioner',
     issuer: 'Amazon Web Services',
     icon: '☁️',
